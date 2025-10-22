@@ -1,0 +1,26 @@
+#Messages
+title-startjob: "&cYou are a pizza delivery man"
+title-startjob-line2: "&cStart your job!"
+title-stopjob: "&aYou have done your job successfully"
+title-stopjob-line2: "&4You have received your reward!"
+Pizza-name: "&e&lPizza"
+## Item Reward
+ItemRewardDisplayname: "&a&lEmerald Money"
+ItemRewardAmount: 50
+#Item Displayname
+Itemdisplayname-Startjob-Ironbars: "&cStart Pizza delivery"
+Start-name: ""
+Delivery1-name: "&cDelivery 1"
+Delivery2-name: "&cDelivery 2"
+## Start Location
+x: -2252
+y: 36
+z: -2401
+## Stop Location Delivery 1
+x-stop1: -2426
+y-stop1: 36
+z-stop1: -2348
+## Stop Location Delivery 2
+x-stop2: -2628
+y-stop2: 37
+z-stop2: -2186

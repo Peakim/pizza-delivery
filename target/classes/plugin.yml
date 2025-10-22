@@ -1,0 +1,17 @@
+name: pizza-delivery-premium
+version: '0.8'
+main: org.peakimo.pizzadeliverypremium.Pizza_delivery_premium
+api-version: '1.16'
+commands:
+  PizzaDelivery-reload:
+    description: Reload Pizza delivery
+    usage: /<command>
+  PizzaDelivery-givedelivery1:
+    description: Give item delivery 1 to player
+    usage: /<command>
+  PizzaDelivery-givedelivery2:
+    description: Give item delivery 2 to player
+    usage: /<command>
+  PizzaDelivery-givestart:
+    description: Give item start to player
+    usage: /<command>
